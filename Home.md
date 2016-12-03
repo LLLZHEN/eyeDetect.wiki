@@ -1,5 +1,7 @@
 ![](http://docs.opencv.org/trunk/opencv-logo-small.png)
 ### Face Detection
+[理论基础](http://www.multimedia-computing.de/mediawiki/images/5/52/MRL-TR-May02-revised-Dec02.pdf)
+
 [Haar Cascades introduction](http://docs.opencv.org/trunk/d7/d8b/tutorial_py_face_detection.html)
 
     CascadeClassifier faceDetector = new CascadeClassifier(mCascadeFile.getAbsolutePath());
