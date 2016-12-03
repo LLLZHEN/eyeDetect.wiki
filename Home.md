@@ -6,6 +6,8 @@
 
     CascadeClassifier faceDetector = new CascadeClassifier(mCascadeFile.getAbsolutePath());
 
+[Train Cascades](http://docs.opencv.org/trunk/dc/d88/tutorial_traincascade.html)
+
 [template matching introduction](http://docs.opencv.org/2.4/doc/tutorials/imgproc/histograms/template_matching/template_matching.html)
 
 
